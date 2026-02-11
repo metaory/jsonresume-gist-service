@@ -1,0 +1,32 @@
+
+https://docs.jsonresume.org/schema
+https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json
+
+https://gist.github.com/metaory/edc7eed02fa5124c49ef3a2c34f2810d
+
+the plan is to be be yet another theme jsonresume.
+
+we already have a good working template and style in astro that I have added as direcotry to this workspace you can also find it in this path /home/metaory/dev/jsonresume-theme-roundy
+
+we need this to be fully static and be hosted on github pages.
+
+the url can be something like
+
+localhost:xxxx/jsonresume-gist-service/{filename}.json
+localhost:xxxx/jsonresume-gist-service/{gist_id}
+
+these could be under separate path param as well like
+localhost:xxxx/jsonresume-gist-service/json/{filename}.json
+localhost:xxxx/jsonresume-gist-service/gist/{gist_id}
+
+so everything should be done on client side and should be fully static.
+
+we like astro and created the static part in it, but we couldnt do client side gist load from it without ugly hacks
+
+so we are open to a complete rewrite in a different framework.
+
+it has to have simple file structure and component based,
+
+conventions over configuration
+
+suggest top recomended idea

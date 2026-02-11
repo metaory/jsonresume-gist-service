@@ -1,0 +1,20 @@
+{
+  "name": "jsonresume-gist-service",
+  "version": "0.0.1",
+  "description": "Static client-side JSON Resume renderer with local JSON and GitHub Gist support",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "metaory",
+  "repository": "git+https://github.com/metaory/jsonresume-gist-service.git",
+  "homepage": "https://metaory.github.io/jsonresume-gist-service/",
+  "bugs": "https://github.com/metaory/jsonresume-gist-service/issues",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && cp public/.nojekyll dist/",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
